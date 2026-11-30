@@ -1,0 +1,10 @@
+{% extends "base.html" %}
+{% block title %}{{ post.title }} | My Django Blog{% endblock %}
+{% block content %}
+<article class="mx-auto article-content">
+  <a href="/" class="text-decoration-none">&larr; Back to all posts</a>
+  <p class="text-primary fw-semibold mt-4 mb-2">{{ post.created_at|date:"F d, Y" }} · {{ post.author }}</p>
+  <h1 class="display-5 fw-bold mb-4">{{ post.title }}</h1>
+  <div class="fs-5 post-content">{{ post.content|linebreaks }}</div>
+</article>
+{% endblock %}

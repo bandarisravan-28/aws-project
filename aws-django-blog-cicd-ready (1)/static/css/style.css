@@ -1,0 +1,18 @@
+body {
+  background: #f8fafc;
+  color: #172033;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+main { flex: 1; }
+.hero { background: linear-gradient(120deg, #dbeafe, #ede9fe); }
+.post-card {
+  border: 0;
+  border-radius: 1rem;
+  transition: transform .2s ease, box-shadow .2s ease;
+}
+.post-card:hover { transform: translateY(-4px); }
+.article-content { max-width: 800px; }
+.post-content { line-height: 1.85; }
+footer { margin-top: auto; }
