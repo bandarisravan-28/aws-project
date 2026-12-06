@@ -10,6 +10,7 @@ phases:
   build:
     commands:
       - python manage.py check
+      - python manage.py test
       - python -m compileall -q blog blogproject
 
 artifacts:
